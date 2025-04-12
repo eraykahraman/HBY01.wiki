@@ -3,7 +3,7 @@
 
 | **ID**   | **Requirement Type**         | **Requirement Description**                                                                                  | **Status** |
 |----------|------------------------------|---------------------------------------------------------------------------------------------------------------|------------|
-| 1.1      | User Requirement              | Application will include user roles: `Module_Owner`, `Netcom_Engineer`, and `Generic_User`.                  | Not Met    |
+| 1.1      | User Requirement              | Application will include user roles: `Module_Owner`, `Netcom_Engineer`, and `Generic_User`.                  |  Met    |
 | 1.2      | User Requirement              | Application will support offline features accessible to all users who install the app.                       | Met    |
 | 2.1.1    | Non-Logged-in - Import        | An "Import DBC" button will allow users to import DBC files.                                                 |  Met    |
 | 2.1.2    | Non-Logged-in - Import        | Users can import up to 10 DBC files.                                                                         |  Met    |
@@ -21,7 +21,7 @@
 | 2.5.2    | Non-Logged-in - Export        | Users can export original DBC files.                                                                         | Not Met    |
 | 3.1.1    | Logged-in - Import            | DBC files will be imported under defined Vehicle Programs.                                                   |  Met    |
 | 3.1.2    | Logged-in - Import            | Vehicle Programs will contain all associated CAN busses.                                                     | Met    |
-| 3.1.3    | Logged-in - Import            | Logged-in users can import all DBCs of a vehicle program.                                                    | Not Met    |
+| 3.1.3    | Logged-in - Import            | Logged-in users can import all DBCs of a vehicle program.                                                    |  Met    |
 | 3.2.1    | Logged-in - View              | Show hierarchical DBC content: network → node → message → signal.                                            |  Met    |
 | 3.2.2    | Logged-in - View              | Nodes include RX/TX messages and signals.                                                                    |  Met    |
 | 3.2.3    | Logged-in - View              | Routing visibility of messages/signals between DBCs (busses).                                                | Not Met    |
